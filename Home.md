@@ -11,4 +11,4 @@ These should things written for general use by the collaboration, meaning, they 
 These folders are institution-specific. Create your folder if you want to, and share and modify scripts among your local colleagues. Note that it's not technically private to your institution. This will also perhaps allow others to see we each solve problems of local interest and to adapt them.
 
 ## Help
-We're building a[list of help videos](https://www.youtube.com/playlist?list=PL_WVrtKSCztreCUVAB9Ux5hKbEFiSTSM2). 
+We're building a [list of help videos](https://www.youtube.com/playlist?list=PL_WVrtKSCztreCUVAB9Ux5hKbEFiSTSM2). 
